@@ -40,7 +40,7 @@ export function ContactScene() {
     <section
       id="contact"
       ref={sectionRef}
-      className="relative w-full py-32 md:py-48 px-6 md:px-12 bg-base overflow-hidden"
+      className="relative w-full pt-32 md:pt-48 pb-8 md:pb-10 px-6 md:px-12 bg-base overflow-hidden"
     >
       {/* Background accent glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-accent-deep/10 blur-[150px] rounded-full pointer-events-none"></div>
@@ -98,7 +98,7 @@ export function ContactScene() {
       </div>
 
       {/* Footer */}
-      <div className="relative max-w-7xl mx-auto mt-32 pt-8 border-t border-white/5">
+      <footer className="relative max-w-7xl mx-auto mt-24 md:mt-32 pt-8 border-t border-white/5">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <span className="font-body text-xs text-muted">
             © {new Date().getFullYear()} Lázaro Kauã. {language === "en" ? "All rights reserved." : "Todos os direitos reservados."}
@@ -109,7 +109,7 @@ export function ContactScene() {
             React + GSAP + TypeScript
           </span>
         </div>
-      </div>
+      </footer>
     </section>
   );
 }

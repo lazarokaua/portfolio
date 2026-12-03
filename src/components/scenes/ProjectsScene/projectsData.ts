@@ -5,6 +5,7 @@ import spotify from "../../../assets/spotify.png";
 import inventoryService from "../../../assets/inventoryService.jpg";
 import rpaCubagem from "../../../assets/rpaCubagem.jpg";
 import dividaApi from "../../../assets/dividaApi.jpg";
+import nexlogOps from "../../../assets/nexlogOps.jpg";
 
 export type ProjectCategory = "all" | "frontend" | "backend" | "automation";
 
@@ -28,6 +29,31 @@ export interface ProjectItem {
 }
 
 export const projectsData: ProjectItem[] = [
+  {
+    id: "nexlog-ops-analytics",
+    category: "automation",
+    inProduction: true,
+    year: "2026",
+    image: nexlogOps,
+    link: "https://github.com/lazarokaua/nexlog-ops-analytics",
+    linkType: "github",
+    tags: [
+      "Python",
+      "Playwright RPA",
+      "Pandas & NumPy",
+      "Supabase Realtime",
+      "React",
+      "TypeScript",
+    ],
+    title: {
+      pt: "NexLog Ops — Inteligência Logística em Tempo Real",
+      en: "NexLog Ops — Real-Time Logistics Intelligence",
+    },
+    description: {
+      pt: "Plataforma operacional ponta a ponta para monitoramento de centros de distribuição: coleta autônoma com Playwright RPA, pipeline ETL vetorizado em Pandas/NumPy com sincronização inteligente por hash SHA-256 e dashboard React + TypeScript com arquitetura Zero-Leak Realtime no Supabase (redução >95% no tráfego WebSocket).",
+      en: "End-to-end operational platform for high-volume distribution centers: autonomous Playwright RPA extraction, vectorized Pandas/NumPy ETL pipelines with SHA-256 diff syncing, and a React + TypeScript real-time dashboard powered by Supabase Zero-Leak Realtime (>95% WebSocket egress reduction).",
+    },
+  },
   {
     id: "medsys-dashboard",
     category: "frontend",
